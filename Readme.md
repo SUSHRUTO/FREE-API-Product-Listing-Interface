@@ -7,15 +7,10 @@ This project integrates the FreeAPI Products endpoint and enhances it with curat
 
 ## 🚀 Live Demo
 
-👉 (Add your deployed link from Vercel / Netlify)
+👉 https://free-api-product-listing-interface-psi.vercel.app/
 
 ---
 
-## 📂 GitHub Repository
-
-👉 (Add your GitHub repo link here)
-
----
 
 ## 📌 Features
 
@@ -88,7 +83,7 @@ https://api.freeapi.app/api/v1/public/randomproducts
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/SUSHRUTO/FREE-API-Product-Listing-Interface
 ```
 
 2. Open the folder
