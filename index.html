@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopEasy - E-commerce</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+  <!-- NAVBAR -->
+  <header class="bg-white shadow-md sticky top-0 z-10">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+
+      <!-- LOGO -->
+      <h1 class="text-2xl font-bold text-green-600">🛒 ShopEasy</h1>
+
+      <!-- SEARCH -->
+      <input 
+        type="text" 
+        placeholder="Search products..." 
+        class="border px-4 py-2 rounded w-1/3 focus:outline-none focus:ring-2 focus:ring-green-400"
+      >
+
+      <!-- FILTER BUTTONS -->
+      <div class="space-x-3">
+        <button onclick="filterProducts('all')" class="px-4 py-2 bg-gray-200 rounded hover:bg-gray-300">All</button>
+        <button onclick="filterProducts('electronics')" class="px-4 py-2 bg-gray-200 rounded hover:bg-gray-300">Electronics</button>
+        <button onclick="filterProducts('fashion')" class="px-4 py-2 bg-gray-200 rounded hover:bg-gray-300">Fashion</button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-7xl mx-auto px-6 py-6">
+
+    <!-- LOADING -->
+    <p id="loading" class="hidden text-center text-lg font-semibold mb-6">
+      Loading products...
+    </p>
+
+    <!-- GRID -->
+    <div id="product-container"
+      class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center text-gray-500 text-sm py-4">
+    © 2026 ShopEasy | Built using FreeAPI
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
