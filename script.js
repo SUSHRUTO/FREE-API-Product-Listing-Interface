@@ -5,7 +5,7 @@ const loadingText = document.getElementById("loading");
 
 let allProducts = [];
 
-// 🔥 CLEAN FASHION DATA (MEN/NEUTRAL)
+// CLEAN FASHION DATA (MEN/NEUTRAL)
 const fashionProducts = [
   {
     title: "Men's Cotton Casual Shirt",
@@ -46,7 +46,7 @@ async function loadProducts() {
 
     let products = result?.data?.data || [];
 
-    // 🔥 FIX ELECTRONICS
+    // FIX ELECTRONICS
     const electronics = products.map(p => ({
       title: p.title || "Electronic Item",
       price: Math.floor((p.price || 50) * 83),
